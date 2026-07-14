@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI ChatBot</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="dark">
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">🤖 AI ChatBot</div>
+
+        <button class="new-chat">➕ New Chat</button>
+
+        <div class="history">
+            <h3>Recent Chats</h3>
+            <div class="history-item">💬 Welcome</div>
+            <div class="history-item">💬 AI Assistant</div>
+            <div class="history-item">💬 Python Chatbot</div>
+        </div>
+
+        <div class="bottom">
+            <button onclick="lightMode()">☀ Light</button>
+            <button onclick="darkMode()">🌙 Dark</button>
+        </div>
+
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+        <div class="topbar">
+            <div class="title">
+                <span class="robot">🤖</span>
+                <span>AI ChatBot</span>
+            </div>
+
+            <div class="status">● Online</div>
+        </div>
+
+        <!-- Chat Area -->
+        <div id="chatbox">
+            <div class="bot">
+                <div class="avatar">🤖</div>
+                <div class="bubble">
+                    Hello 👋<br>
+                    I am your AI Assistant.<br>
+                    Ask me anything!
+                </div>
+            </div>
+        </div>
+
+        <!-- Typing -->
+        <div id="typing">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <!-- Input -->
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Message AI..."
+                autocomplete="off"
+            >
+
+            <!-- ❌ MIC BUTTON REMOVED -->
+            
+            <button class="send-btn" onclick="send()">➤</button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
